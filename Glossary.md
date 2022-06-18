@@ -24,6 +24,7 @@
 |Neutralized|If the race is neutralized, overtaking is forbidden and drivers are not driving top speed anymore.|
 |Out-lap|The lap a driver does as he comes out of the pitlane|
 |Overcut|You stay out when the driver ahead pits giving you immediate track position, hoping to keep it when you pit yourself.|
+|Pole position|If you qualify first, you grab the pole position. If due to penalties you're not allowed to start first, nobody starts on pole position.|
 |Porpoising|Sort of bunny hopping because the ground effects is too strong. The car gets sucked to the ground, once it contacts the ground the effect disappears and the car bounces up, creating an infinite loop. This usually happens at high speed. Some teams are struggling more with this than others.| 
 |Race director|Calls when red flags or safety cars should come into play.|
 |Rear wing|The rear spoiler of the car, it creates downforce.|
