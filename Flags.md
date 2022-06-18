@@ -23,5 +23,8 @@
 |Board with raindrops|Caution, rain has started, this is now officially a wet race and the wet tire compounds can be used.|
 ## Safety Car
 ### Procedure
+If the race director sees it necessary, a safety car is called in. The safety car leads the lead car and bunches up the pack. This creates a gap for marshalls to sweep the track and evactuate any stranded cars. Any lapped cars can unlap themselves under safety car by overtaking the safety car. Otherwise overtaking under safety car is strictly prohibited.
 ### Safety car restarts
+A message: *Safety Car in this lap* will appear. The lead driver can drive slower than the safety car now. The safety car drives away and into the pit. The lead car can resume racing, if he crosses the start finish line overtaking is again permitted.
 ## Virtual Safety Car
+All cars get a message to follow a certain delta. Their speeds are lowered by 40%. Overtaking is prohibited and the race is neutralised. Gaps between cars are maintained and when the race is resumed nobody should have gained an advantage.

@@ -14,6 +14,7 @@
 |Front wing|The spoiler mounted at the front of the car, creates downforces and managees the air around the car.|
 |Garage|Indoor space where the team can work on the car.|
 |Grand slam|A feat achieved by a driver who wins a Grand Prix from pole position, leading every lap of the race, and setting the fastest lap of the race.|
+|Gravel trap|A pit filled with gravel to catch a car that went off so it doesn't hit the wall. If the car can't get out with external help they must retire from the race.|
 |Grid|The start place. Grid-box: Marking on the start straight where a car should stand.|
 |Ground effect|New in 2022: the floor of the car is shaped in such a way that it gets sucked to the ground. A big amount of downforce comes from this.|
 |Halo|Safety bar in front of the driver's head. Arguably saved many lives since it's introduction in 2017.|
@@ -37,6 +38,7 @@
 |Sidepod|Air-inlets at the side of the car.|
 |Steward|Person who decides on penalties, employed by FIA.|
 |T-cam|Black or yellow camera on top of the roll hoop.|
+|Tec-Pro barrier|A safer barrier to catch cars that crash into them.|
 |Track limits|A vague definition of the edge of track. This is not consistent between tracks. Sometimes it's the white line, sometimes it's the kerb. Drivers to go over track limits will have their lap time deleted. Subsequent infringements in the race will lead to a [penalty](./Pitstop#penalties).|
 |Track position|Your position in the race.|
 |Undercut|The drivers stops a (few) lap(s) before the driver ahead in the hopes of gaining track position when the driver ahead pits.|
