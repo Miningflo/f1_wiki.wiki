@@ -14,4 +14,4 @@
 |Porpoising|Sort of bunny hopping because the ground effects is too strong. The car gets sucked to the ground, once it contacts the ground the effect disappears and the car bounces up, creating an infinite loop. This usually happens at high speed. Some teams are struggling more with this than others.| 
 |Rear wing|The rear spoiler of the car, it creates downforce.|
 |Safety car|A car that comes onto the track after an incident, drivers are to follow this car. See [[Flags#safety-car]]|
-|Track limits|A vague definition of the edge of track. This is not consistent between tracks. Sometimes it's the white line, sometimes it's the kerb. Drivers to go over track limits will have their lap time deleted. Subsequent infringements in the race will lead to a [penalty](../Pitstop#penalties).|
+|Track limits|A vague definition of the edge of track. This is not consistent between tracks. Sometimes it's the white line, sometimes it's the kerb. Drivers to go over track limits will have their lap time deleted. Subsequent infringements in the race will lead to a [penalty](./Pitstop#penalties).|
