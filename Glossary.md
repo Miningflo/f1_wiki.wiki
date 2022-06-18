@@ -17,17 +17,21 @@
 |Halo|Safety bar in front of the driver's head. Arguably saved many lives since it's introduction in 2017.|
 |Hot lap|Used mostly in qualifying and sometimes in practice. This means the driver is going as fast as he can.|
 |In-lap|Lap the driver does where at the end he comes into the pitlane|
-|KERS|Kinetic energy recovery system. A system that charges the battery under breaking|
-|Lights out|The start of a race|
+|KERS|Kinetic energy recovery system. A system that charges the battery under breaking.|
+|Lights out|The start of a race.|
+|Marshall|People next to the track with flags and fire extinguishers.|
+|Medical car|Car with a doctor and medical equipment, follows during the first lap because that's when most incidents happen.|
 |Neutralized|If the race is neutralized, overtaking is forbidden and drivers are not driving top speed anymore.|
 |Out-lap|The lap a driver does as he comes out of the pitlane|
 |Overcut|You stay out when the driver ahead pits giving you immediate track position, hoping to keep it when you pit yourself.|
 |Porpoising|Sort of bunny hopping because the ground effects is too strong. The car gets sucked to the ground, once it contacts the ground the effect disappears and the car bounces up, creating an infinite loop. This usually happens at high speed. Some teams are struggling more with this than others.| 
+|Race director|Calls when red flags or safety cars should come into play.|
 |Rear wing|The rear spoiler of the car, it creates downforce.|
 |Roll hoop|Highest part of the car, serves protection when the car rolls over.|
 |Safety car|A car that comes onto the track after an incident, drivers are to follow this car. See [[Flags#safety-car]]|
 |Sector|A part of the track. Every track is split in 3 about equal sectors.|
 |Sidepod|Air-inlets at the side of the car.|
+|Steward|Person who decides on penalties, employed by FIA.|
 |T-cam|Black or yellow camera on top of the roll hoop.|
 |Track limits|A vague definition of the edge of track. This is not consistent between tracks. Sometimes it's the white line, sometimes it's the kerb. Drivers to go over track limits will have their lap time deleted. Subsequent infringements in the race will lead to a [penalty](./Pitstop#penalties).|
 |Track position|Your position in the race.|
