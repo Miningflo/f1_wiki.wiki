@@ -12,9 +12,12 @@
 |FIA|The governing body, makes the rules and oversees safety|
 |Formation lap|Lap at the start of the race where drivers drive slowly. This is so they can warm up their tires before the race and to check if everyobdy can get away (a.k.a. their car works) so no horrible accidents happen at the start.|
 |Front wing|The spoiler mounted at the front of the car, creates downforces and managees the air around the car.|
+|Garage|Indoor space where the team can work on the car.|
+|Grand slam|A feat achieved by a driver who wins a Grand Prix from pole position, leading every lap of the race, and setting the fastest lap of the race.|
 |Grid|The start place. Grid-box: Marking on the start straight where a car should stand.|
 |Ground effect|New in 2022: the floor of the car is shaped in such a way that it gets sucked to the ground. A big amount of downforce comes from this.|
 |Halo|Safety bar in front of the driver's head. Arguably saved many lives since it's introduction in 2017.|
+|Hattrick|Three successive race wins, winning the same event three times in a row, or securing pole position, fastest lap and race victory in one event.|
 |Hot lap|Used mostly in qualifying and sometimes in practice. This means the driver is going as fast as he can.|
 |In-lap|Lap the driver does where at the end he comes into the pitlane|
 |KERS|Kinetic energy recovery system. A system that charges the battery under breaking.|

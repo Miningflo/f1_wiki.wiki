@@ -25,6 +25,22 @@ In a normal race-weekends points can only be scored on sunday.
 
 ### Sprint Race-weekend
 In a sprint weekend, the schedule is a little different. Instead of qualifying, a sprint race determines the grid for sunday.
-- day1 Fp1, Q
-- day2 Fp2, sprint
-- day3 race
+- Day 1: **FP1** as normal and **Qualifying** as normal. Qualifying determines the grid for the sprint.
+- Day 2: **FP2** as normal and the **Sprint**, a 100km minirace where pitstops are optional to determine the grid on sunday.
+- Day 3: **Race** as usual
+
+Scoring in a sprint weekend:
+
+In a sprint weekend you can score in the race as usual, but you can also score during the sprint.
+
+|Sprint position|Points|
+|:---:|:---:|
+|1|8|
+|2|7|
+|3|6|
+|4|5|
+|5|4|
+|6|3|
+|7|2|
+|8|1|
+|9-20|0|

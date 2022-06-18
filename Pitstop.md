@@ -1,6 +1,23 @@
-Mandatory tire change in dry
-Speed limit in the pitlane
+During a dry race, at least 2 tire compounds must be used, so every driver has to make at least 1 pitstop. During a wet race this is not mandatory and a pitstop is technically not required, altough fresher rubber gives you a significant advantage.
+
+If drivers enter the pitlane they must adhere to a speed limit which is track specific but usually between 60 and 80 km/h.
+
 ## Tires
+### Dry compounds
+The dry compounds from soft to hard:
+- C5
+- C4
+- C3
+- C2
+- C1
+
+Pirelli chooses 3 of these tire compounds for a race weekend. Usually it are 3 consecutive compounds but that is not always the case. These 3 picks then get labeled as soft, medium and hard. Softer tires are quicker but also degrade quicker. This plays a huge role into strategy.
+
+For wet weather racing there are 2 tire compounds: the inter(mediate) and the wet.
+
+![](./tires/tire.png)
+From left to right:
+HARD, MEDIUM, SOFT, INTER, WET
 ## Penalties
 Driver penalties can be gathered through several manners. Erratic driving, crashing into other cars, speeding in the pitlane, using more than the regulated amount of power unit components during the season, impeding during qualifying, cutting a corner, ...
 
