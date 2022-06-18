@@ -1,1 +1,3 @@
 teams
+
+|Logo|Team|Livery|

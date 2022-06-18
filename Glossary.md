@@ -1,5 +1,6 @@
 | Term |Explanation|
 |----------|-------------|
+|Airbox|Air inlet above the driver's head.|
 |Box|The pitstop box, literally a box taped on the ground where the car should stop.|
 |Box-Box|A call to the driver to make the pitstop.|
 |Cooldown lap|Used mostly in qualifying and sometimes in practice. The driver is driving slow on the track. The driver is trying to cool the brakes and recharge the battery for the next hot lap.|
@@ -13,6 +14,7 @@
 |Front wing|The spoiler mounted at the front of the car, creates downforces and managees the air around the car.|
 |Grid|The start place. Grid-box: Marking on the start straight where a car should stand.|
 |Ground effect|New in 2022: the floor of the car is shaped in such a way that it gets sucked to the ground. A big amount of downforce comes from this.|
+|Halo|Safety bar in front of the driver's head. Arguably saved many lives since it's introduction in 2017.|
 |Hot lap|Used mostly in qualifying and sometimes in practice. This means the driver is going as fast as he can.|
 |In-lap|Lap the driver does where at the end he comes into the pitlane|
 |KERS|Kinetic energy recovery system. A system that charges the battery under breaking|
@@ -22,8 +24,11 @@
 |Overcut|You stay out when the driver ahead pits giving you immediate track position, hoping to keep it when you pit yourself.|
 |Porpoising|Sort of bunny hopping because the ground effects is too strong. The car gets sucked to the ground, once it contacts the ground the effect disappears and the car bounces up, creating an infinite loop. This usually happens at high speed. Some teams are struggling more with this than others.| 
 |Rear wing|The rear spoiler of the car, it creates downforce.|
+|Roll hoop|Highest part of the car, serves protection when the car rolls over.|
 |Safety car|A car that comes onto the track after an incident, drivers are to follow this car. See [[Flags#safety-car]]|
 |Sector|A part of the track. Every track is split in 3 about equal sectors.|
+|Sidepod|Air-inlets at the side of the car.|
+|T-cam|Black or yellow camera on top of the roll hoop.|
 |Track limits|A vague definition of the edge of track. This is not consistent between tracks. Sometimes it's the white line, sometimes it's the kerb. Drivers to go over track limits will have their lap time deleted. Subsequent infringements in the race will lead to a [penalty](./Pitstop#penalties).|
 |Track position|Your position in the race.|
 |Undercut|The drivers stops a (few) lap(s) before the driver ahead in the hopes of gaining track position when the driver ahead pits.|

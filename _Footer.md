@@ -1,2 +1,3 @@
 - Word explanations can be found in the *[[Glossary]]*
 - The official *[F1 website](https://f1.com)*
+- Current *[standings](https://www.formula1.com/en/results.html)*
