@@ -1,1 +1,7 @@
-Sidebar
+* [[Home]]
+  * Who?
+    * [[Teams]]
+    * [[Drivers]]
+  * [[Race-weekend]]
+  * [[Flags]]
+  * [[Pitstop]]

@@ -1,1 +1,2 @@
-Word explanations can be found in the *[[Glossary]]*
+- Word explanations can be found in the *[[Glossary]]*
+- The official *[F1 website](https://f1.com)*
